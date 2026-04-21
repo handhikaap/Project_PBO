@@ -1,0 +1,15 @@
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\config\DataSeeder.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\controller\TransactionController.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\exception\GlobalExceptionHandler.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\exception\ResourceNotFoundException.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\model\Person.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\model\Role.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\model\User.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\model\WasteCategory.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\model\WasteTransaction.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\repository\CategoryRepository.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\repository\TransactionRepository.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\repository\UserRepository.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\service\impl\TransactionServiceImpl.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\service\interfaces\TransactionService.java
+D:\UTSPRAK_PBO\smartcommunity\src\main\java\com\project\smartcommunity\SmartcommunityApplication.java
